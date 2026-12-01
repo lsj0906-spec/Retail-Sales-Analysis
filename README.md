@@ -97,3 +97,9 @@ Project Outcome
 This project demonstrates practical skills in data preparation, SQL-based business analysis, profitability evaluation, customer segmentation, and interactive dashboard development.
 
 It showcases an end-to-end retail analytics workflow, from raw transaction data to business insights and visualization.
+
+Dashboard Report
+
+The complete Power BI dashboard is available here:
+
+[View Power BI Dashboard Report](reports/Retail_Sales_Analysis.pdf)
