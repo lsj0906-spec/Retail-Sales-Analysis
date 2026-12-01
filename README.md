@@ -102,4 +102,4 @@ Dashboard Report
 
 The complete Power BI dashboard is available here:
 
-[View Power BI Dashboard Report](Retail_Sales_Analysis_Dashboard.pdf)
+[View Power BI Dashboard Report](Retail_Sales_Analysis.pdf)
