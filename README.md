@@ -102,7 +102,7 @@ Dashboard Report
 
 The complete Power BI dashboard is available here:
 
-[View Power BI Dashboard Report](Retail_Sales_Analysis.pdf)
+[查看 Python 分析笔记本](Python/Python/Retail_Sales_Analysis_Portfolio%20%281%29.ipynb)
 
 Python Analysis
 
