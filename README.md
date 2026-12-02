@@ -103,3 +103,9 @@ Dashboard Report
 The complete Power BI dashboard is available here:
 
 [View Power BI Dashboard Report](Retail_Sales_Analysis.pdf)
+
+Python Analysis
+
+Explore the complete Python data analysis workflow, including data cleaning, exploratory analysis, business insights, and visualizations.
+
+[View Python Analysis Notebook](python/Retail_Sales_Analysis_Portfolio (1).ipynb)
