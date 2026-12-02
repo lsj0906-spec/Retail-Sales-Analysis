@@ -108,4 +108,4 @@ Python Analysis
 
 Explore the complete Python data analysis workflow, including data cleaning, exploratory analysis, business insights, and visualizations.
 
-[View Python Analysis Notebook](Python/Python/Retail_Sales_Analysis_Portfolio (1).ipynb)
+[View Python Analysis Notebook](Python/Python/Retail_Sales_Analysis_Portfolio%20%281%29.ipynb)
